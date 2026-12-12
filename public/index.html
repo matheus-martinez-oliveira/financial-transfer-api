@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abertura de conta — Demonstração</title><link rel="stylesheet" href="style.css"></head>
+<body><main><h1>Abertura de conta</h1><p>Demonstração local. Use somente dados fictícios. Nenhum dado será enviado ou armazenado.</p>
+<form id="cadastro-form" novalidate>
+<label for="cpf">CPF</label><input id="cpf" inputmode="numeric" required aria-describedby="cpf-error"><span id="cpf-error"></span>
+<label for="data-nascimento">Data de nascimento</label><input id="data-nascimento" type="date" required aria-describedby="data-error"><span id="data-error"></span>
+<label for="telefone">Telefone com DDD</label><input id="telefone" type="tel" required aria-describedby="telefone-error"><span id="telefone-error"></span>
+<button type="submit">Validar formulário</button><p id="status" role="status"></p>
+</form></main><script src="script.js"></script></body></html>
