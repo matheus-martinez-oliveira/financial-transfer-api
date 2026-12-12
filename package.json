@@ -1,0 +1,17 @@
+{
+  "name": "financial-transfer-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Educational financial transfer REST API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
