@@ -1,5 +1,7 @@
 # Financial Transfer REST API
 
+[![CI](https://github.com/matheusmartinez776/financial-transfer-api/actions/workflows/ci.yml/badge.svg)](https://github.com/matheusmartinez776/financial-transfer-api/actions/workflows/ci.yml)
+
 Educational Node.js and Express project adapted with AI assistance from sections 2.2 and 2.5 of the 2025 Interdisciplinary Integrated Project at Anhanguera University.
 
 ## Features
@@ -30,3 +32,7 @@ Run tests with `npm test`. Test cases are provided but have not yet been execute
 ## Adaptation and limitations
 
 The original endpoint, Portuguese request fields and demonstration balances are retained. Improvements include integer-cent arithmetic, strict numeric validation, rejection of same-account transfers, native UUID generation and the minimum-age check specified in the report. The original code used in-memory objects rather than a real database; this adaptation also uses in-memory storage. The form only validates locally and does not create an account or transmit personal information. CPF validation checks format and length, not official checksum or identity. No authentication, durable ledger or production banking security is implemented. Use fictional data only.
+
+## Continuous integration
+
+GitHub Actions runs the project checks on pushes and pull requests. See the linked workflow for actual results. A configured workflow does not imply passing tests.
