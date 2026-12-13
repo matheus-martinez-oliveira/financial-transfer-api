@@ -25,6 +25,7 @@ function createApp() {
       return fail('Valor deve ter até duas casas decimais');
     }
     if (contas.get(contaOrigem) < cents) return fail('Saldo insuficiente');
+    if (!Number.isSafeInteger(contas.get(contaDestino) + cents)) return fail('Saldo destino inválido');
     const idTransacao = randomUUID();
     transacoes.push({ id: idTransacao, contaOrigem, contaDestino, valor,
       data: new Date().toISOString(), status: 'Concluída' });
@@ -38,6 +39,7 @@ function createApp() {
   });
   app.use((err, req, res, next) => {
     if (err.type === 'entity.parse.failed') return res.status(400).json({ mensagem: 'JSON inválido' });
+    if (err.type === 'entity.too.large') return res.status(413).json({ mensagem: 'Requisição muito grande' });
     res.status(500).json({ mensagem: 'Erro interno' });
   });
   return app;
