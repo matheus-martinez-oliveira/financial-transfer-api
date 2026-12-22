@@ -1,10 +1,10 @@
 # Financial Transfers and Account Statements
 
-[![CI](https://github.com/matheus-martinez-oliveira/financial-transfer-api/actions/workflows/ci.yml/badge.svg)](https://github.com/matheus-martinez-oliveira/financial-transfer-api/actions/workflows/ci.yml)
+[![CI](https://github.com/matheusmartinezai/financial-transfer-api/actions/workflows/ci.yml/badge.svg)](https://github.com/matheusmartinezai/financial-transfer-api/actions/workflows/ci.yml)
 
 **Academic project date** — November 2025
 
-This educational adaptation combines the Node.js and Express API, local form and [MySQL statement project](https://github.com/matheus-martinez-oliveira/financial-statement-mysql) from the same interdisciplinary assignment. The database integration was added later with AI assistance.
+This educational adaptation combines the Node.js and Express API, local form and [MySQL statement project](https://github.com/matheusmartinezai/financial-statement-mysql) from the same interdisciplinary assignment. The database integration was added later with AI assistance.
 
 ## Local demo
 
