@@ -1,6 +1,8 @@
 # Financial Transfer REST API
 
-[![CI](https://github.com/matheusmartinez776/financial-transfer-api/actions/workflows/ci.yml/badge.svg)](https://github.com/matheusmartinez776/financial-transfer-api/actions/workflows/ci.yml)
+[![CI](https://github.com/matheus-martinez-oliveira/financial-transfer-api/actions/workflows/ci.yml/badge.svg)](https://github.com/matheus-martinez-oliveira/financial-transfer-api/actions/workflows/ci.yml)
+
+**Academic project date:** November 2025
 
 Educational Node.js and Express project adapted with AI assistance from sections 2.2 and 2.5 of the 2025 Interdisciplinary Integrated Project at Anhanguera University.
 
