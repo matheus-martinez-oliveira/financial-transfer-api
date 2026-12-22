@@ -9,7 +9,9 @@ CREATE TABLE IF NOT EXISTS Contas (
 CREATE TABLE IF NOT EXISTS Transacoes (
     id_transacao INT AUTO_INCREMENT PRIMARY KEY,
     id_conta INT NOT NULL,
-    transferencia CHAR(36),\n    UNIQUE KEY transfer_leg (transferencia,id_conta),\n    tipo ENUM('CREDITO','DEBITO') NOT NULL,
+    transferencia CHAR(36),
+    UNIQUE KEY transfer_leg (transferencia,id_conta),
+    tipo ENUM('CREDITO','DEBITO') NOT NULL,
     valor DECIMAL(15,2) NOT NULL CHECK (valor > 0),
     data_transacao DATETIME DEFAULT CURRENT_TIMESTAMP,
     FOREIGN KEY (id_conta) REFERENCES Contas(id_conta),
